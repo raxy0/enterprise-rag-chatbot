@@ -1,0 +1,10 @@
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+numpy>=1.26
+faiss-cpu>=1.8
+# Optional: real semantic embeddings (downloads all-MiniLM-L6-v2 on first run).
+# Without it, the offline hashing embedder is used.
+sentence-transformers>=2.7
+# Optional: LLM generation. Without OPENAI_API_KEY, answers are extractive.
+openai>=1.30
